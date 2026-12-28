@@ -1,24 +1,24 @@
 {
-  "versionCode": 224,
-  "versionName": "3.14",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.14/TelaioTV-3.14.apk",
-  "apkSha256": "9a02b6b77be30df269ca3d522b69e1f4a07eb6934fab434cdf9c49ce3dfcaeeb",
+  "versionCode": 225,
+  "versionName": "3.15",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.15/TelaioTV-3.15.apk",
+  "apkSha256": "cfa0a745483815ca6cb2a9d0eb8bfaba04e81408de47ba4b0124eadc5d7e4316",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.14/TelaioTV-3.14-arm64.apk",
-      "sha256": "13af7a4d1533d19b081f2fc689ea53190323d18d612e4be2a7454ddb89c4f8aa",
-      "bytes": 28781661
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.15/TelaioTV-3.15-arm64.apk",
+      "sha256": "2ded2e3292330b719bf28b5699e1f71d3610feba9d471a61cb4c127344bf105f",
+      "bytes": 28781905
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.14/TelaioTV-3.14-arm32.apk",
-      "sha256": "2e33cf9370e529ca39f959fe4f4569452aa941acd718be454ba5398ffc9c1247",
-      "bytes": 23398035
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.15/TelaioTV-3.15-arm32.apk",
+      "sha256": "a91fb25cca5bd88275f11c492502b1c887ae69a2378c0a5d3fcfd8cf54bc2ec7",
+      "bytes": 23398279
     }
   },
-  "notes": "Versione dedicata a spazio, velocità e sicurezza: nessun canale o strumento nuovo.\n- Molto meno spazio: su Android TV l'app passa da circa 65 a 27 MB, sul telefono da 70 a 32. Resta solo ciò che serve davvero, una volta sola, e i distintivi dei canali si disegnano al momento.\n- Se aggiorni da una versione precedente ricevi prima il pacchetto per tutti i dispositivi: Telaio ti propone una volta quello su misura, più piccolo. Poi li sceglie da solo.\n- Pulizia automatica: file degli aggiornamenti già installati, avanzi di scaricamenti interrotti, memoria delle pagine dei siti oltre 40 MB (gli accessi restano), modello dei sottotitoli e lingue della traduzione non usati da due settimane.\n- Impostazioni, nuova voce \"Spazio\": quanto occupa ogni parte e cosa liberare.\n- Avvio più rapido e circa un terzo di memoria in meno: l'elenco dei canali e la mappa si preparano mentre si vede il logo, e le librerie che non servono restano spente.\n- Mentre guardi un canale i controlli dei pallini aspettano: rete e processore restano al video.\n- Sicurezza: un aggiornamento si apre solo se ha la stessa firma di Telaio; la pagina di accesso ai siti non si può registrare né fotografare; passando a un telefono nuovo si portano solo preferiti e impostazioni, mai gli accessi.",
+  "notes": "- Sottotitoli automatici: una scelta sola. Dalla rotella si sceglie la lingua (italiano, inglese, spagnolo, francese, tedesco e altre) oppure \"Spenti\"; la voce \"Traduzione\" non c'e' piu'.\n- Sullo schermo si vede solo la lingua scelta, grande come prima l'italiano: mai piu' due testi insieme. La prima volta che scegli una lingua diversa dall'italiano si scaricano circa 30 MB; nel frattempo i sottotitoli restano in italiano.\n- Le frasi lunghe si dividono invece di essere tagliate, e il riquadro non lampeggia tra una frase e l'altra. Cambiando canale spariscono subito le parole di quello prima.\n- TV locali che trasmettono solo a tratti (InfoMediaNews, TV Centro Marche, Primativvu', Irpinia TV, TeleRoma 56): pallino verde quando sono in onda, grigio quando no; lo zapping le salta se non trasmettono.",
   "channels": {
-    "updated": 1798460430,
-    "sha256": "2285d3528eac13aa99ae2c03de2f19ca103adc2d4e6d680b31118a7d79cd2788",
+    "updated": 1798461998,
+    "sha256": "f3ed3ec1227d5f091247aa6500f0fd1fe8b1830da1882793250ba6b04563bcf0",
     "file": "channels.bin"
   }
 }
