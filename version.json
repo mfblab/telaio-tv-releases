@@ -1,34 +1,34 @@
 {
-  "versionCode": 226,
-  "versionName": "3.16",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.16/TelaioTV-3.16.apk",
-  "apkSha256": "7dbe71e83629fec15e705e5f33084c183b0085b9154a28451ba8099c093106a1",
+  "versionCode": 227,
+  "versionName": "3.17",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.17/TelaioTV-3.17.apk",
+  "apkSha256": "6ad1ee97c5d23f022db3365fc5abfb487ed1ec4182b309613f9d0b674ca7d777",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.16/TelaioTV-3.16-arm64.apk",
-      "sha256": "044a25da524ae59af652ebee0876e23cc38184beaada6f71455a87db9fa28694",
-      "bytes": 11941242
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.17/TelaioTV-3.17-arm64.apk",
+      "sha256": "8e401687539a241103e62ae6e950b3f15ea4eb400b854e611ca449ce761c9033",
+      "bytes": 11963002
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.16/TelaioTV-3.16-arm32.apk",
-      "sha256": "e004bfb7d7adfa3ae7f5c567863d422b29e986b18526041dfedc8227f659cfb3",
-      "bytes": 11308974
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.17/TelaioTV-3.17-arm32.apk",
+      "sha256": "c8f9ce577c76154056a5b58952b304086068f0a50479ad52613a9f10ccf941a6",
+      "bytes": 11330734
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.16/TelaioTV-3.16-arm64-lingue.apk",
-      "sha256": "945d959bc2d19ceb7bd1c32c4ab3459501a4ee65488e7233aedfb74aaba8ba57",
-      "bytes": 28832113
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.17/TelaioTV-3.17-arm64-lingue.apk",
+      "sha256": "9aecb96eec45a69ade441c435c17d922e1d82a673b2cd4ae2b26f4c31e61554d",
+      "bytes": 28853873
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.16/TelaioTV-3.16-arm32-lingue.apk",
-      "sha256": "19578e9c678405b9709875282affca95735c6e39a54f73e77819c022a6014da4",
-      "bytes": 23448487
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.17/TelaioTV-3.17-arm32-lingue.apk",
+      "sha256": "8e86f2cd9cafe0429cdf62fdf803cba0841674637845b586868f39e26a88d484",
+      "bytes": 23470247
     }
   },
-  "notes": "- Versione leggera: circa 11 MB in meno. I sottotitoli sono in italiano; se scegli un'altra lingua, Telaio propone da solo la versione completa.\n- Torna indietro nella diretta, sui canali che lo permettono (da mezz'ora a quattro ore): freccia sinistra sulla TV, pulsanti ai lati di Pausa sul telefono.\n- VPN: se un canale non parte, Telaio dice se la VPN risulta spenta; appena la accendi il canale riparte da solo.\n- Telelombardia, Antenna 3, Televomero, NOItv, Laqtv, Alma TV, Donna TV e Nexo TV si vedono nel lettore di Telaio, senza aprire il sito.\n- Tieni premuto un canale: preferito, nascondi e, sul telefono, avviso per le dirette dei canali a tratti. I nascosti si rimettono dalle Impostazioni.\n- Preferiti dal telefono alla TV sulla rete di casa, con un codice: Impostazioni, Esporta o importa i preferiti.\n- Webcam delle citta' (si accende nelle Impostazioni): 49 webcam dai siti di enti pubblici e associazioni, in 11 regioni, con video in diretta di Venezia e dell'Etna.\n- All'avvio: la Home oppure subito l'ultimo canale visto (Impostazioni).\n- Rete lenta o VPN: se i dati arrivano, Telaio aspetta il canale fino a 21 secondi invece di arrendersi dopo 9.\n- Home classica della TV come quella del telefono: griglia e mappa in alto.\n- Nascosti dieci canali senza nessuna diretta su internet (Super!, Toscana TV, VideoGruppo e altri).",
+  "notes": "- Webcam divise per regione: si trovano in fondo a ogni regione, come le istituzioni. La lista unica in \"Tutta Italia\" non c'è più.\n- Filtro delle città, solo per le webcam: Tutte, Venezia, Padova, Treviso… e poi Laghi, Mare, Montagna, Autostrade. Compare nelle regioni con almeno tre luoghi.\n- 16 webcam nuove da fonti ufficiali: Torino, Verbania, Cannobio, Omegna, lago di Mergozzo, Sacra di San Michele, Padova, Bolzano, Merano, Bressanone, Brunico, Vipiteno e lago di Resia. Ora sono 65; le prossime città arrivano con l'elenco, senza aggiornare l'app.\n- La ricerca e i Preferiti comprendono anche le webcam. Si accendono sempre da Impostazioni.",
   "channels": {
-    "updated": 1798474539,
-    "sha256": "1c1109c29e46d6ad59ad7896aaa49a1000e6ff9a9198d000e6afacdd1540f425",
+    "updated": 1798482146,
+    "sha256": "ffc0b9a23f6fcd1f80074c01d62d3c6f1e7ad907ef721fe9ba1eb63392a0cc67",
     "file": "channels.bin"
   }
 }
