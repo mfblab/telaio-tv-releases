@@ -17,8 +17,8 @@
   },
   "notes": "Versione dedicata a spazio, velocità e sicurezza: nessun canale o strumento nuovo.\n- Molto meno spazio: su Android TV l'app passa da circa 65 a 27 MB, sul telefono da 70 a 32. Resta solo ciò che serve davvero, una volta sola, e i distintivi dei canali si disegnano al momento.\n- Se aggiorni da una versione precedente ricevi prima il pacchetto per tutti i dispositivi: Telaio ti propone una volta quello su misura, più piccolo. Poi li sceglie da solo.\n- Pulizia automatica: file degli aggiornamenti già installati, avanzi di scaricamenti interrotti, memoria delle pagine dei siti oltre 40 MB (gli accessi restano), modello dei sottotitoli e lingue della traduzione non usati da due settimane.\n- Impostazioni, nuova voce \"Spazio\": quanto occupa ogni parte e cosa liberare.\n- Avvio più rapido e circa un terzo di memoria in meno: l'elenco dei canali e la mappa si preparano mentre si vede il logo, e le librerie che non servono restano spente.\n- Mentre guardi un canale i controlli dei pallini aspettano: rete e processore restano al video.\n- Sicurezza: un aggiornamento si apre solo se ha la stessa firma di Telaio; la pagina di accesso ai siti non si può registrare né fotografare; passando a un telefono nuovo si portano solo preferiti e impostazioni, mai gli accessi.",
   "channels": {
-    "updated": 1798454573,
-    "sha256": "e4a3da2a4b8bfce9e896a5dbee4ea36759912b450a946a4d47ac807e9f5cd60e",
+    "updated": 1798460430,
+    "sha256": "2285d3528eac13aa99ae2c03de2f19ca103adc2d4e6d680b31118a7d79cd2788",
     "file": "channels.bin"
   }
 }
