@@ -27,8 +27,8 @@
   },
   "notes": "- Webcam divise per regione: si trovano in fondo a ogni regione, come le istituzioni. La lista unica in \"Tutta Italia\" non c'è più.\n- Filtro delle città, solo per le webcam: Tutte, Venezia, Padova, Treviso… e poi Laghi, Mare, Montagna, Autostrade. Compare nelle regioni con almeno tre luoghi.\n- 16 webcam nuove da fonti ufficiali: Torino, Verbania, Cannobio, Omegna, lago di Mergozzo, Sacra di San Michele, Padova, Bolzano, Merano, Bressanone, Brunico, Vipiteno e lago di Resia. Ora sono 65; le prossime città arrivano con l'elenco, senza aggiornare l'app.\n- La ricerca e i Preferiti comprendono anche le webcam. Si accendono sempre da Impostazioni.",
   "channels": {
-    "updated": 1798482146,
-    "sha256": "ffc0b9a23f6fcd1f80074c01d62d3c6f1e7ad907ef721fe9ba1eb63392a0cc67",
+    "updated": 1798503124,
+    "sha256": "301906be7e67110b02e3e2018c858d991f364690bbc7f9c79ee075450b4f3801",
     "file": "channels.bin"
   }
 }
