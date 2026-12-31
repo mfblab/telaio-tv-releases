@@ -1,34 +1,34 @@
 {
-  "versionCode": 231,
-  "versionName": "3.21",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21.apk",
-  "apkSha256": "9fe8aafa33231366c542ca7a24007b22c9d59eedca9f4457f4a7e5ec1f098aa6",
+  "versionCode": 233,
+  "versionName": "3.23",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23.apk",
+  "apkSha256": "a180e968bce3912644c9dfc0d113797bd8db057e26c28a7f4bf11b0b98c9cbd7",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm64.apk",
-      "sha256": "987e05194a83470914fe68259c69a42e784b35a7f3e16ee372cb07d5a3799b91",
-      "bytes": 12046643
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm64.apk",
+      "sha256": "aaf572b74e0e555facc375193b3f0a8b53bd4ff36604718002ba4e1678d55efb",
+      "bytes": 12048127
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm32.apk",
-      "sha256": "b26f89ca265c07a8783f188a114c0df0cad83ea1e387e192779aef6bbd7b2209",
-      "bytes": 11414375
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm32.apk",
+      "sha256": "bb587d65494dfa64cf9424ac572b76d00b69ac9f815fba686397b731fa1c6889",
+      "bytes": 11415859
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm64-lingue.apk",
-      "sha256": "b46b49b199ec943d65b8fbc73202359b711324de58bd7569fab44a134ef98e9a",
-      "bytes": 28937546
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm64-lingue.apk",
+      "sha256": "e6447384e598657c5cdc546e653bf9fc62c3fcfd13efb71c431cc7027bd850f6",
+      "bytes": 28939030
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm32-lingue.apk",
-      "sha256": "3e520690a8803d8550eb8a709d85ab7b14c8f05f3791a54eb82985bb85a53649",
-      "bytes": 23553920
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm32-lingue.apk",
+      "sha256": "4a5460d3855b44a4e2657f54abe91d191102cd3fa598b5f5dc8a7dea4fbbc446",
+      "bytes": 23555404
     }
   },
-  "notes": "- 24 canali nuovi, tutti da fonti ufficiali. Veneto: Telebelluno, Telecittà, Bella e Monella, Piterpan, Company TV. Lombardia: Unica TV, Milano Pavia TV, Antenna 2, SeilaTV. Sicilia: Teleacras, TVR Xenon, Tele8, Etna Espresso, Alpa Uno. Campania: Telecolore, Set TV, Telenostra. Marche: FM TV, Rossini TV. E poi Rete Biella, Studio Delta, Lady Radio, TeleTusciaSabina 2000 e Match Music (232).\n- Foggia TV si vede quando trasmette su YouTube.\n- Mediaset, La7 e gli altri canali che passano dal sito ufficiale: dopo il primo, i canali dello stesso sito partono prima. Telaio passa dall'uno all'altro dentro la pagina già aperta, e tornando alla Home la tiene pronta per cinque minuti, ferma e muta.\n- Mentre il canale si apre c'è solo la barra: «Apro la diretta dal sito ufficiale» compare se il sito ci mette più di otto secondi. Sulla TV la pagina pesa meno: le copertine nascoste sotto il video non si scaricano.\n- «Accedi» compare solo quando serve: senza account Mediaset ferma la diretta dopo qualche minuto. Si fa una volta sola e vale per tutti i suoi canali.\n- La memoria delle pagine si svuota da sola sopra i 100 MB (prima 40).\n- «Segnala un problema» riporta i tempi di apertura degli ultimi due canali dai siti ufficiali.\n- «Diretta non disponibile» parla della pagina ufficiale solo quando c'è il pulsante per aprirla.\n- Il titolo del canale non finisce più sotto la barra dell'orologio.",
+  "notes": "- Flusso diretto, dove il sito ufficiale lo dà, anche per i canali che passavano dal player del sito: Telelombardia, Antenna 3, San Marino RTV, NOItv, Nexo TV, Televomero e Laqtv. Partono prima e hanno i sottotitoli automatici, la doppia visione e la trasmissione alla TV. Se il flusso non va, Telaio passa da solo al player del sito.\n- Telelombardia e Antenna 3: passando dall'uno all'altro restava il video del primo. Ora ognuno mostra il suo.\n- San Marino RTV, il canale 550, tra i Generalisti; San Marino RTV Sport (93) in Emilia-Romagna e in Sport.\n- Cookie dei siti ufficiali: tra le scelte minime che Telaio fa da solo c'è anche «Continua con essenziali».",
   "channels": {
-    "updated": 1798682562,
-    "sha256": "00d3cf429c5ce31e0c7aa525e77d711249d26a40d5fb227e98c89ea3a101a1eb",
+    "updated": 1798719166,
+    "sha256": "5847ac7ba1933b5d13c031ac3bbd4ed95f674d85504da20c8d3155e8bcf6a049",
     "file": "channels.bin"
   }
 }
