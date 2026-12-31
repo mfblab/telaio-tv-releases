@@ -1,34 +1,34 @@
 {
-  "versionCode": 233,
-  "versionName": "3.23",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23.apk",
-  "apkSha256": "a180e968bce3912644c9dfc0d113797bd8db057e26c28a7f4bf11b0b98c9cbd7",
+  "versionCode": 234,
+  "versionName": "3.24",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.24/TelaioTV-3.24.apk",
+  "apkSha256": "292a19fe6c5c27d43d7dcbc6f60f37a670bf93d0325f561b725f770b8b60bd36",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm64.apk",
-      "sha256": "aaf572b74e0e555facc375193b3f0a8b53bd4ff36604718002ba4e1678d55efb",
-      "bytes": 12048127
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.24/TelaioTV-3.24-arm64.apk",
+      "sha256": "9c364f03f527f8b9b4736130d28ce04437ed2c32880d865a003d5cb9f4a4b476",
+      "bytes": 12049495
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm32.apk",
-      "sha256": "bb587d65494dfa64cf9424ac572b76d00b69ac9f815fba686397b731fa1c6889",
-      "bytes": 11415859
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.24/TelaioTV-3.24-arm32.apk",
+      "sha256": "8be895ec744c3d454a21e6b7077ddf4f7ace9348d69191aa645236e9e5ba68b1",
+      "bytes": 11417227
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm64-lingue.apk",
-      "sha256": "e6447384e598657c5cdc546e653bf9fc62c3fcfd13efb71c431cc7027bd850f6",
-      "bytes": 28939030
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.24/TelaioTV-3.24-arm64-lingue.apk",
+      "sha256": "a60ee9fb17bbb42bcbacb0953711425a45f63fe0623936403620e7b096e61588",
+      "bytes": 28940390
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.23/TelaioTV-3.23-arm32-lingue.apk",
-      "sha256": "4a5460d3855b44a4e2657f54abe91d191102cd3fa598b5f5dc8a7dea4fbbc446",
-      "bytes": 23555404
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.24/TelaioTV-3.24-arm32-lingue.apk",
+      "sha256": "dceb6486ba25c8b51c19dc0a2d0d4d7736589f9a8b5d5e7acab0fae440343d4e",
+      "bytes": 23556764
     }
   },
-  "notes": "- Flusso diretto, dove il sito ufficiale lo dà, anche per i canali che passavano dal player del sito: Telelombardia, Antenna 3, San Marino RTV, NOItv, Nexo TV, Televomero e Laqtv. Partono prima e hanno i sottotitoli automatici, la doppia visione e la trasmissione alla TV. Se il flusso non va, Telaio passa da solo al player del sito.\n- Telelombardia e Antenna 3: passando dall'uno all'altro restava il video del primo. Ora ognuno mostra il suo.\n- San Marino RTV, il canale 550, tra i Generalisti; San Marino RTV Sport (93) in Emilia-Romagna e in Sport.\n- Cookie dei siti ufficiali: tra le scelte minime che Telaio fa da solo c'è anche «Continua con essenziali».",
+  "notes": "- 13 canali nuovi, tutti col flusso diretto del sito ufficiale. Calabria: Telecalabria RTC, GS Channel, Radio Onda Verde TV. Campania: CalcioNapoli24 TV, Sport Channel 214. E poi Telelibertà (Piacenza), Radio Number One TV (Lombardia), Radio Punto Zero TV (Trieste), RTS con EjaTV (Sardegna), 70-80 TV e RadioCom.tv. In italiano da oltre confine, in Altri: TeleTicino (Svizzera) e TV Capodistria (Slovenia).\n- Via i 15 canali senza una diretta, come Telebrindisi e Canale 9, e la voce «Canali senza diretta» delle Impostazioni: in lista resta solo chi ha una diretta ufficiale. Un controllo li riprova ogni lunedì, e chi torna in onda rientra al suo posto.\n- Memoria delle pagine: il limite segue lo spazio libero del dispositivo (da 20 a 100 MB), e se per due settimane non apri canali dai siti si svuota da sola. Preferiti e accessi restano.",
   "channels": {
-    "updated": 1798719166,
-    "sha256": "5847ac7ba1933b5d13c031ac3bbd4ed95f674d85504da20c8d3155e8bcf6a049",
+    "updated": 1798724662,
+    "sha256": "eaf6fb1aa4aae113a4283d414a941ad46e4761e3700f53e219ab4429d2a20b52",
     "file": "channels.bin"
   }
 }
