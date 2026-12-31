@@ -1,34 +1,34 @@
 {
-  "versionCode": 230,
-  "versionName": "3.20",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.20/TelaioTV-3.20.apk",
-  "apkSha256": "b1591a2f0953fc16f3ecb599d2eb11a57601596a90501c31407c42a7b26d613c",
+  "versionCode": 231,
+  "versionName": "3.21",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21.apk",
+  "apkSha256": "9fe8aafa33231366c542ca7a24007b22c9d59eedca9f4457f4a7e5ec1f098aa6",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.20/TelaioTV-3.20-arm64.apk",
-      "sha256": "858e997db60ae19ac4a3530139b66b020d2c82d073d28fa82853316ac79a60ba",
-      "bytes": 12023223
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm64.apk",
+      "sha256": "987e05194a83470914fe68259c69a42e784b35a7f3e16ee372cb07d5a3799b91",
+      "bytes": 12046643
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.20/TelaioTV-3.20-arm32.apk",
-      "sha256": "893d5e596a244fc4910515ee3f220d8da50a258bad14b580a3a3b21d38c0868e",
-      "bytes": 11390955
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm32.apk",
+      "sha256": "b26f89ca265c07a8783f188a114c0df0cad83ea1e387e192779aef6bbd7b2209",
+      "bytes": 11414375
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.20/TelaioTV-3.20-arm64-lingue.apk",
-      "sha256": "411c3deed469f7ab683fdb5e1c72e56da6e1b83e99ffe5e76613964dae8625c4",
-      "bytes": 28914126
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm64-lingue.apk",
+      "sha256": "b46b49b199ec943d65b8fbc73202359b711324de58bd7569fab44a134ef98e9a",
+      "bytes": 28937546
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.20/TelaioTV-3.20-arm32-lingue.apk",
-      "sha256": "c6e95bbc1abb5abd122bd60eb2f8848853a08c1abd19cdaf74558a6a262b0778",
-      "bytes": 23530500
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.21/TelaioTV-3.21-arm32-lingue.apk",
+      "sha256": "3e520690a8803d8550eb8a709d85ab7b14c8f05f3791a54eb82985bb85a53649",
+      "bytes": 23553920
     }
   },
-  "notes": "- Sulla TV la Home è più leggera: le liste cambiano subito, senza animazione, e tenendo premuta una freccia lo scorrimento sta al passo col telecomando. Nella 3.19 le animazioni nuove avevano appesantito il cambio di scheda: l'ho misurato su una TV simulata e corretto. Sul telefono le animazioni restano.\n- Provata su una TV simulata con Android 8.0, la versione più vecchia su cui Telaio si installa. Da ora i controlli automatici girano anche su Android 8 a ogni versione.\n- Android vecchi (dall'8 al 13): riconosciute anche le autorità di certificazione più recenti. Prima, se un sito ne usava una, il canale non partiva.\n- Sottotitoli: la domanda prima di scaricarli compariva due volte, una sopra l'altra. Ora è una.\n- Se il certificato di un sito viene rifiutato, il lettore lo dice subito invece di aspettare a vuoto.\n- Proiettori: nell'Atlante due colonne invece di tre, i nomi dei canali si leggono per intero.",
+  "notes": "- 24 canali nuovi, tutti da fonti ufficiali. Veneto: Telebelluno, Telecittà, Bella e Monella, Piterpan, Company TV. Lombardia: Unica TV, Milano Pavia TV, Antenna 2, SeilaTV. Sicilia: Teleacras, TVR Xenon, Tele8, Etna Espresso, Alpa Uno. Campania: Telecolore, Set TV, Telenostra. Marche: FM TV, Rossini TV. E poi Rete Biella, Studio Delta, Lady Radio, TeleTusciaSabina 2000 e Match Music (232).\n- Foggia TV si vede quando trasmette su YouTube.\n- Mediaset, La7 e gli altri canali che passano dal sito ufficiale: dopo il primo, i canali dello stesso sito partono prima. Telaio passa dall'uno all'altro dentro la pagina già aperta, e tornando alla Home la tiene pronta per cinque minuti, ferma e muta.\n- Mentre il canale si apre c'è solo la barra: «Apro la diretta dal sito ufficiale» compare se il sito ci mette più di otto secondi. Sulla TV la pagina pesa meno: le copertine nascoste sotto il video non si scaricano.\n- «Accedi» compare solo quando serve: senza account Mediaset ferma la diretta dopo qualche minuto. Si fa una volta sola e vale per tutti i suoi canali.\n- La memoria delle pagine si svuota da sola sopra i 100 MB (prima 40).\n- «Segnala un problema» riporta i tempi di apertura degli ultimi due canali dai siti ufficiali.\n- «Diretta non disponibile» parla della pagina ufficiale solo quando c'è il pulsante per aprirla.\n- Il titolo del canale non finisce più sotto la barra dell'orologio.",
   "channels": {
-    "updated": 1798642241,
-    "sha256": "47e4fc3cbdf6f105db5e7c93eedaf2a368658bd7bbfdbd6616b571f8a8d17b35",
+    "updated": 1798682562,
+    "sha256": "00d3cf429c5ce31e0c7aa525e77d711249d26a40d5fb227e98c89ea3a101a1eb",
     "file": "channels.bin"
   }
 }
