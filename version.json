@@ -1,34 +1,34 @@
 {
-  "versionCode": 237,
-  "versionName": "3.27",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.27/TelaioTV-3.27.apk",
-  "apkSha256": "cd4a3d1d45306b3edebe4afd8295bac7a64be0dd468eef8a0ce63529458ba64d",
+  "versionCode": 238,
+  "versionName": "3.28",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28.apk",
+  "apkSha256": "8b358a9fbd024edeba178d687af30a00799f0002a2da44c3e61fb0e3f6744b81",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.27/TelaioTV-3.27-arm64.apk",
-      "sha256": "a7cad44a57b4c78811b5dc91fa74b14d275968a85ec4ddbe89752349885b5ba1",
-      "bytes": 12078052
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm64.apk",
+      "sha256": "060830bf98965077345f36fac831b75157373fe255b5315e11e62876b8b7a22d",
+      "bytes": 12101462
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.27/TelaioTV-3.27-arm32.apk",
-      "sha256": "7039952822be66a4e13268a5847f8efaa602614f8e0dc8c8924fa036e6c20e39",
-      "bytes": 11445784
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm32.apk",
+      "sha256": "9d162ad119584c58508a05062aed5bb95a41e0c881c8a2fbdae033828cef069a",
+      "bytes": 11469194
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.27/TelaioTV-3.27-arm64-lingue.apk",
-      "sha256": "9e4ec1e742bd80695e9b71f056744abeb5afefee205dbe027de2d9b5fbf85e24",
-      "bytes": 28968955
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm64-lingue.apk",
+      "sha256": "0c9d2bf2013e24824ebf4cac83e22e5834f132e86c4e933923a02afd9ed921c4",
+      "bytes": 28985519
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.27/TelaioTV-3.27-arm32-lingue.apk",
-      "sha256": "607d5f8d5efd308c51e2999858a55faebb6c6cd63aa9911f328a617b43a75e1b",
-      "bytes": 23585329
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm32-lingue.apk",
+      "sha256": "8253df24e45eb8425135bfcc31e096bafab10bd40c712d3097d61c30976e58f1",
+      "bytes": 23601893
     }
   },
-  "notes": "- Guida TV: i programmi di oggi di 61 canali, dalla guida ufficiale di tivù, più «Ora in onda» e «Stasera in TV». Si apre dalla Home, tenendo premuto un canale e dalle opzioni del lettore. Sulla TV basta fermarsi su un canale per vederne i programmi: OK lo apre, freccia destra scorre la pagina. Sul telefono «Guarda la diretta», nella griglia di tutti i canali, apre il canale in Telaio. Si spegne da Impostazioni → Funzioni aggiuntive.\n- Sugli schermi stretti (TV a 720p, proiettori, tablet piccoli) i pulsanti in alto che non ci stanno col nome restano come icone: prima uscivano dal bordo.",
+  "notes": "- Home del telefono più ordinata: al posto delle dodici categorie c'è un pulsante solo, che dice dove sei e quanti canali ci sono, e apre l'elenco. Saperi e Podcast stanno a parte, perché non sono dirette. In fondo a ogni categoria un pulsante porta alla successiva.\n- Sulla TV le categorie occupano due righe invece di tre: si vede una riga di canali in più.\n- Il pallino dello stato sta accanto al numero: i nomi lunghi hanno più posto e vanno a capo meno spesso.\n- Conteggi veri: «Nazionali» e «Regionali» al posto di «Tutta Italia» e «Per regione», e nella ricerca il totale. Prima «195 canali» contava i nazionali più i regionali ripetuti in Musica, Sport e Notizie.\n- Mediaset, La7 e discovery+ hanno una pagina loro in Impostazioni → Canali e video. Per ognuno puoi scegliere l'app ufficiale: i suoi canali si aprono lì. Di suo è spento.\n- Mediaset all'estero: Telaio dice la regola ufficiale (nell'Unione Europea serve un abbonamento attivato in Italia) e lì non consiglia più la VPN, che Mediaset non ammette.\n- La7 non ha più l'accesso dentro Telaio: per guardare non serve.\n- «Cancella i dati dei siti»: cookie, accessi e memoria di tutte le pagine aperte in Telaio, in un colpo solo.\n- Per sapere se sei collegato a Mediaset, Telaio chiede alla pagina solo se c'è una sessione, non più i dati dell'account.\n- Note legali corrette: per Rai, TV8, Cielo e altri il server ufficiale dà un indirizzo temporaneo a ogni visione. Telaio lo usa in quel momento e non lo salva.",
   "channels": {
-    "updated": 1798802058,
-    "sha256": "103feca5db08f348afba2546cde0449e72ea9efe10adf3c86f7e95ad4dc49709",
+    "updated": 1798808784,
+    "sha256": "c970eff5795e51bb21b2b2044f89a5e60c994dfc28f35b52216abab007d68b79",
     "file": "channels.bin"
   }
 }
