@@ -1,34 +1,34 @@
 {
-  "versionCode": 235,
-  "versionName": "3.25",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.25/TelaioTV-3.25.apk",
-  "apkSha256": "8c65eca49e647a86cb0dff35f9b4b2f5867f23ae260699c0efc87b9beacc2c29",
+  "versionCode": 236,
+  "versionName": "3.26",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.26/TelaioTV-3.26.apk",
+  "apkSha256": "a23bc886a81f5c6c8be67467a57c64d8b89f4eda27bac5487dc6e7bc3517fd73",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.25/TelaioTV-3.25-arm64.apk",
-      "sha256": "6327f43f1fdff3484191b0bd4d61d7e13a1a81b78b216219f5ca0129a0a2ddf1",
-      "bytes": 12049887
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.26/TelaioTV-3.26-arm64.apk",
+      "sha256": "d52e6c5fea9ecdaf5654f2ae1cda004c8fe028a0725bed3e86568b2bd3b5ec58",
+      "bytes": 12056955
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.25/TelaioTV-3.25-arm32.apk",
-      "sha256": "9cec741b37ae31e00538c8dc3ae17bf2f6dfb31d4b418c5e10600e70c75cd5c8",
-      "bytes": 11417619
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.26/TelaioTV-3.26-arm32.apk",
+      "sha256": "385666a196468c41527a8b201410b5f47518e35f0c00b575e7d7e95ebd7b57a7",
+      "bytes": 11424687
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.25/TelaioTV-3.25-arm64-lingue.apk",
-      "sha256": "93c56c3fe30a5a03ec0cd8e165f71ac40ab033fd7feb3d4d0380240874b4a658",
-      "bytes": 28940782
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.26/TelaioTV-3.26-arm64-lingue.apk",
+      "sha256": "c66884cffd50bf0963fb1943521e964813cb497ec58d199f4a6e7b32ac012055",
+      "bytes": 28947846
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.25/TelaioTV-3.25-arm32-lingue.apk",
-      "sha256": "fff8c53212bff18ecf18a47ab2ea21bcb305540788ea043427a6bd854479f8c5",
-      "bytes": 23557156
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.26/TelaioTV-3.26-arm32-lingue.apk",
+      "sha256": "1d8846d36539f204ab514f8f91feda5ef0ad4232ca3f32c85ff7f3a70900eb4c",
+      "bytes": 23564220
     }
   },
-  "notes": "- Solo dirette vere: ogni flusso diretto è stato guardato per venti minuti. Telecity (Piemonte e Valle d'Aosta) e Canale 21 mostravano uno spot registrato, Telelombardia e Antenna 3 sempre gli stessi 40 secondi: ora hanno la loro diretta, in HD. E se un flusso manda un filmato registrato, Telaio lo scarta e passa alla riserva o al sito ufficiale.\n- 25 canali nuovi. Rai Südtirol, col TGR di Bolzano, è il primo canale regionale della Rai. Poi Radio Capital TV, Nexum Channel (403), Value 24, Arte Network Orler (137) e 20 regionali: Milanow, Giovanni Paolo TV, Radio Sorrriso TV, TC2, NTI, Tuscany Channel, Errevuti, RTM Marche, Standby TV, Notix TV, Zona RCS TV, Radio Alfa TV, Radio Ritmo 80 TV, Italiacable, Jonica Radio TV, Cam Tele 3, Tele Pegaso, Zerouno TV, Vintage Radio TV e Radio Time TV.\n- Escono 21 canali senza una vera diretta: 10 spenti e 11 con un cartello fermo, il nero o un'animazione a ripetizione. Chi torna in onda rientra al suo posto.\n- Ogni canale nella sua regione: Sicilia 242, Telemilano e Radio Norba TV escono dalle sezioni nazionali. Preferiti e canali nascosti restano.\n- Numeri del telecomando allineati agli elenchi ufficiali per 23 canali.",
+  "notes": "- I telegiornali regionali della Rai: 21 TGR, ognuno nella sua regione (Trento e Bolzano hanno il loro), coi numeri ufficiali da 801 a 823. Vanno in diretta alle 14:00 e alle 19:30: in quei momenti salgono in cima alla regione, negli altri il riquadro dice gli orari.\n- 13 canali nuovi, tutti guardati in onda per venti minuti. Nazionali: Primaset (149), NTR 264 e Beat Italiano. Regionali: Rete 8 Sport e Rete 8 Extra (Abruzzo), Teleischia Radio TV (Campania), Tu Day e Canale 81 Lazio (Lazio), TT2 e TT24 Teletutto (Lombardia), Zerouno TV Music (Sicilia), TVL Sport (Toscana), TeleGalileo (Umbria).\n- Peer.TV Südtirol è in italiano (prima si apriva la versione inglese).\n- Tolti Genius 240, che vende pronostici del lotto al telefono, e Nexum Channel: per le note legali del suo sito serve il permesso dell'editore.\n- Numeri del telecomando: nel lettore funzionano anche quelli dei canali locali sopra il 19. Vale la tua regione; se nella tua quel numero non c'è, si apre il canale di un'altra, purché ce l'abbia uno solo.\n- Riserve vere: via 13 indirizzi che portavano allo stesso server, così un canale spento si riconosce prima; Telemantova, RTTR, TRL e TRIS Sicilia ne hanno una su un altro server del loro sito.",
   "channels": {
-    "updated": 1798746219,
-    "sha256": "01950cfe65482005c6648bf4f9a3ea14fe4e067845cf65701c1283f29d913869",
+    "updated": 1798765815,
+    "sha256": "89ec4dee45f9d2f0f805903c321fa01dc7b438c187685161792e5a9b94d0aff1",
     "file": "channels.bin"
   }
 }
