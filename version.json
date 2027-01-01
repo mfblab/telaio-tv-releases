@@ -1,34 +1,34 @@
 {
-  "versionCode": 238,
-  "versionName": "3.28",
-  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28.apk",
-  "apkSha256": "8b358a9fbd024edeba178d687af30a00799f0002a2da44c3e61fb0e3f6744b81",
+  "versionCode": 239,
+  "versionName": "3.29",
+  "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.29/TelaioTV-3.29.apk",
+  "apkSha256": "c20c23ea254ecf8e0bafc074b2d81491665056395425c0b5c0478df7e309c3f4",
   "apks": {
     "arm64": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm64.apk",
-      "sha256": "060830bf98965077345f36fac831b75157373fe255b5315e11e62876b8b7a22d",
-      "bytes": 12101462
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.29/TelaioTV-3.29-arm64.apk",
+      "sha256": "e982535accf1388463fd64b8ab13b8a7d904e5b66e833713da59832f06b5d99a",
+      "bytes": 12103098
     },
     "arm32": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm32.apk",
-      "sha256": "9d162ad119584c58508a05062aed5bb95a41e0c881c8a2fbdae033828cef069a",
-      "bytes": 11469194
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.29/TelaioTV-3.29-arm32.apk",
+      "sha256": "5f7e81c5325af3d63b7765f5cc7c272744ab639cd63772c44396178166d7a841",
+      "bytes": 11470830
     },
     "arm64_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm64-lingue.apk",
-      "sha256": "0c9d2bf2013e24824ebf4cac83e22e5834f132e86c4e933923a02afd9ed921c4",
-      "bytes": 28985519
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.29/TelaioTV-3.29-arm64-lingue.apk",
+      "sha256": "182739be74d11fa7e758d57413572764fd0cfdb4c5f87b6442a264f15b205d7c",
+      "bytes": 28987155
     },
     "arm32_lingue": {
-      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.28/TelaioTV-3.28-arm32-lingue.apk",
-      "sha256": "8253df24e45eb8425135bfcc31e096bafab10bd40c712d3097d61c30976e58f1",
-      "bytes": 23601893
+      "apk": "https://github.com/mfblab/telaio-tv-releases/releases/download/v3.29/TelaioTV-3.29-arm32-lingue.apk",
+      "sha256": "06a84b23b34ef6bdfbe0f430dc7fbffcece29c48a4ec6e0169505617514aeae2",
+      "bytes": 23603529
     }
   },
-  "notes": "- Home del telefono più ordinata: al posto delle dodici categorie c'è un pulsante solo, che dice dove sei e quanti canali ci sono, e apre l'elenco. Saperi e Podcast stanno a parte, perché non sono dirette. In fondo a ogni categoria un pulsante porta alla successiva.\n- Sulla TV le categorie occupano due righe invece di tre: si vede una riga di canali in più.\n- Il pallino dello stato sta accanto al numero: i nomi lunghi hanno più posto e vanno a capo meno spesso.\n- Conteggi veri: «Nazionali» e «Regionali» al posto di «Tutta Italia» e «Per regione», e nella ricerca il totale. Prima «195 canali» contava i nazionali più i regionali ripetuti in Musica, Sport e Notizie.\n- Mediaset, La7 e discovery+ hanno una pagina loro in Impostazioni → Canali e video. Per ognuno puoi scegliere l'app ufficiale: i suoi canali si aprono lì. Di suo è spento.\n- Mediaset all'estero: Telaio dice la regola ufficiale (nell'Unione Europea serve un abbonamento attivato in Italia) e lì non consiglia più la VPN, che Mediaset non ammette.\n- La7 non ha più l'accesso dentro Telaio: per guardare non serve.\n- «Cancella i dati dei siti»: cookie, accessi e memoria di tutte le pagine aperte in Telaio, in un colpo solo.\n- Per sapere se sei collegato a Mediaset, Telaio chiede alla pagina solo se c'è una sessione, non più i dati dell'account.\n- Note legali corrette: per Rai, TV8, Cielo e altri il server ufficiale dà un indirizzo temporaneo a ogni visione. Telaio lo usa in quel momento e non lo salva.",
+  "notes": "- Nove, Real Time, DMAX, Giallo, Food Network, HGTV, Discovery e Discovery Turbo: il loro player aspetta la scelta sui cookie, e il rifiuto sta nascosto dentro «Mostra finalità». Ora Telaio lo trova e risponde al posto tuo, sempre con i soli cookie essenziali. Se un sito lascia solo accettare tutto, te lo dice e scegli tu nella pagina ufficiale, dove adesso l'avviso si vede.\n- Mediaset e La7: niente più fotogramma fermo prima che il canale parta. L'attesa sparisce quando il video si muove davvero.\n- La7: titolo, barra, «Restart» e volume del suo player non restano più sopra il film.\n- Scorrendo in fretta i canali Mediaset si poteva vedere Canale 5 con scritto Italia 1: ora il video compare solo quando la pagina è davvero su quel canale.\n- Mediaset senza accesso: già durante l'attesa Telaio dice che può fermarsi dopo qualche minuto, e se non parte propone prima «Accedi», poi l'app ufficiale.\n- Se il server di un sito nega la diretta, Telaio lo dice subito. Se un flusso diretto senza riserve tarda, aspetta un po' di più.\n- «Adesso non è in onda» spiega il motivo giusto per ogni canale: le sedute per i consigli, le dirette per i giornali, le partite per lo sport.\n- In pausa col telecomando compare «In pausa».\n- Telaio non consiglia più la VPN in nessun cartello.\n- Registro errori: un sito che parte solo a volte lascia traccia, e ci sono sempre le sue ultime due aperture.",
   "channels": {
-    "updated": 1798808784,
-    "sha256": "c970eff5795e51bb21b2b2044f89a5e60c994dfc28f35b52216abab007d68b79",
+    "updated": 1798845471,
+    "sha256": "d1705457dfaca9c6dcdb3ff5507eae89aae53fc9c4130420d8c929babbaf274d",
     "file": "channels.bin"
   }
 }
