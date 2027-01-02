@@ -27,8 +27,8 @@
   },
   "notes": "- Zapping: da una scheda si scorrono i suoi canali, poi la scheda dopo; da una regione, regione dopo regione. In alto c'è scritto dove sei, e un avviso ti dice quando cambi scheda. Da Generalisti o battendo un numero si va per numero, come in TV. Scegliendo «Le tue regioni» in Impostazioni, Canali e video, dopo Nove vengono i tuoi canali locali.\n- Volume uniforme: i canali che trasmettono troppo forte si abbassano da soli. Vale per i flussi diretti e si spegne nelle Impostazioni.\n- Mediaset e La7: la loro pagina resta pronta dieci minuti anche mentre guardi altro. Tornandoci non riparte da zero.\n- Accesso a Mediaset: riusciva ma non restava salvato. Ora «Accesso effettuato» compare solo quando è vero. La prima volta Telaio spiega perché conviene entrare.\n- Telefono: in orizzontale il video prende tutto lo schermo. Un pulsante in alto a destra lo gira anche con la rotazione bloccata.\n- Istituzioni: da 5 a 47 voci. Ci sono i consigli di regioni e città, e arrivano Quirinale, Farnesina, Interno, Istruzione, Polizia di Stato, CNEL, Istat, Commissione e Parlamento europeo. Vanno in onda solo in certi momenti.\n- Impostazioni in quattro sezioni invece di sei.\n- Twitch e Dailymotion: fuori onda il cartello ha il nome giusto.\n- Canale 88 MadeinBO TV non è più nello Sport.",
   "channels": {
-    "updated": 1798851977,
-    "sha256": "e5406a641d2ae9f91b9a27d9869f36aab476b7f8567845e00543c9f27cf3592b",
+    "updated": 1798891541,
+    "sha256": "cd2d501c6e0425ad85815e3e2589148558900d302b856c11866fd52f4b6210cf",
     "file": "channels.bin"
   }
 }
